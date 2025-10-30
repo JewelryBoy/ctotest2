@@ -1,0 +1,27 @@
+{
+  "name": "mp3-player-frontend",
+  "version": "0.1.0",
+  "description": "Frontend application for MP3 Player",
+  "type": "module",
+  "scripts": {
+    "dev": "echo 'Frontend not yet implemented. Run npm install and set up Vite.' && exit 0",
+    "build": "echo 'Build not yet configured'",
+    "preview": "echo 'Preview not yet configured'",
+    "test": "echo 'Tests not yet configured'",
+    "lint": "echo 'Linting not yet configured'",
+    "format": "echo 'Formatting not yet configured'",
+    "type-check": "echo 'Type checking not yet configured'"
+  },
+  "keywords": [
+    "mp3",
+    "music",
+    "player",
+    "react",
+    "vite"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
