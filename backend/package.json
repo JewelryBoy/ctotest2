@@ -1,0 +1,28 @@
+{
+  "name": "mp3-player-backend",
+  "version": "0.1.0",
+  "description": "Backend API for MP3 Player application",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "echo 'Backend not yet implemented. Install dependencies and configure your server.' && exit 0",
+    "build": "echo 'Build not yet configured'",
+    "start": "echo 'Start not yet configured'",
+    "test": "echo 'Tests not yet configured'",
+    "lint": "echo 'Linting not yet configured'",
+    "format": "echo 'Formatting not yet configured'",
+    "migrate": "echo 'Migrations not yet configured'",
+    "seed": "echo 'Seeding not yet configured'"
+  },
+  "keywords": [
+    "mp3",
+    "music",
+    "player",
+    "streaming",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
